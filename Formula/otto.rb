@@ -43,6 +43,9 @@ class Otto < Formula
       or keep it in your menu bar, starting at login:
         brew services start otto
 
+      Want it in Spotlight (⌘-Space) and double-clickable?
+        otto install-app            # drops Otto.app into ~/Applications
+
       Custom wake word:   otto enroll-wake "hey otto"
       Uninstall the login item:   brew services stop otto
     EOS
