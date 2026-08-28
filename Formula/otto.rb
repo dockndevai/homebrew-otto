@@ -4,7 +4,7 @@ class Otto < Formula
   # Otto's Python deps (Whisper/torch/…) are too large and platform-specific to vendor as
   # Homebrew resources, and the app repo is private — so this is a HEAD-only formula that
   # clones over your SSH key. Install with:  brew install --HEAD dockndevai/otto/otto
-  head "git@github.com:dockndevai/otto-assist.git", branch: "main"
+  head "ssh://git@github.com/dockndevai/otto-assist.git", branch: "main"
 
   depends_on "ffmpeg"       # audio/video for the canvas + TTS pipeline
   depends_on :macos         # menu bar, `say`, launchd
