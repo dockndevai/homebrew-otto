@@ -1,5 +1,8 @@
 # Otto — Homebrew tap
 
+**Website: [dockndevai.github.io/orrin-site](https://dockndevai.github.io/orrin-site/)**
+
+
 [Otto](https://github.com/dockndevai/otto-assist) is a voice & a screen for the Claude you
 already run: a macOS menu-bar assistant that talks to your own Claude Code (your MCP servers,
 subagents, skills, `CLAUDE.md`) and renders answers on a JARVIS-style canvas.
